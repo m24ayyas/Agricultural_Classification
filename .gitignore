@@ -1,0 +1,7 @@
+spark_env/
+spark_env_311/
+Phase1_B12_Data/
+.ipynb_checkpoints/
+Spark_Assignment1.ipynb
+__pycache__/
+*.zip
